@@ -238,4 +238,4 @@ function Metric({title,value,change,down,icon:Icon,tone,note}) {
   return <div className="metric-card"><div className="metric-top"><span>{title}</span><div className={`metric-icon ${tone}`}><Icon size={18}/></div></div><div className="metric-value">{value}</div><div className="metric-bottom"><span className={`metric-change ${down ? "negative" : ""}`}>{down ? <ArrowDownRight size={14}/> : <ArrowUpRight size={14}/>} {change}</span><span>{note}</span></div><div className={`metric-decoration ${tone}`}/></div>;
 }
 
-createRoot(document.getElementById("root")).render(<App/>
+createRoot(document.getElementById("root")).render(<App/>);
